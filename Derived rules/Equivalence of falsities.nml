@@ -1,0 +1,24 @@
+Metavariable P:Statement
+Metavariable Q:Statement
+
+Rule (EquivalenceOfFalsities)
+  Premises
+    ¬P
+    ¬Q
+  Conclusion
+    P 𝗂𝖿𝖿 Q
+  Proof
+    Suppose
+      ¬P
+    Then
+      ¬Q
+    ¬P ⇒ ¬Q by ImplicationIntroduction
+    Q ⇒ P by NegatedContraposition
+    Suppose
+      ¬Q
+    Then
+      ¬P
+    ¬Q ⇒ ¬P by ImplicationIntroduction
+    P ⇒ Q by NegatedContraposition
+  Therefore
+    P 𝗂𝖿𝖿 Q by BiconditionalIntroduction
